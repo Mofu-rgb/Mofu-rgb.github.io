@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúl Siñani - Portafolio</title>
+    <link rel="stylesheet" href="css/portafolio.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <main class="hero-container">
+        <div class="content-wrapper">
+            
+            <div class="left-content">
+                <div class="main-header-area">
+                    <img src="src/png/BIENVENIDO SOY SAUL SIÑANI DISEÑADOR  GRÁFICO UX _ UI_.png" alt="Bienvenido Saúl Siñani" class="titulo-img">
+                    
+                    <a href="VISTA/SobreMi.html" class="play-btn">
+                        <img src="src/svg/play1.svg" alt="play" class="titulo-img">
+                    </a>
+                </div>
+
+                <div class="action-buttons">
+
+                    <div class="email-copy-wrapper">
+                        <span class="email-text" onclick="selectText(this)">slsc123panic@gmail.com</span>
+                        <button class="copy-action-btn" onclick="copyEmailManual(this)" title="Copiar email">
+                            <span class="icon-container" id="email-icon">
+                                <img src="src/svg/copy.svg" alt="copy" class="svg-icon">
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="cv-download-wrapper">
+                        <a href="src/pdf/HOJA DE VIDA.pdf" target="_blank" class="cv-text-link">Revisar CV</a>
+                        <a href="src/pdf/HOJA DE VIDA.pdf" download="Curriculum_Saul_Sinani" class="download-action-btn" title="Descargar CV">
+                            <span class="icon-container">
+                                <img src="src/svg/download1.svg" alt="download" class="svg-icon">
+                            </span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="right-content">
+                <img src="src/png/fancy1.png" alt="Personaje Saúl" class="hero-character">
+            </div>
+
+        </div>
+    </main>
+
+
+<section class="seccion-habilidades">
+    <div class="onda-bg">
+        <img src="src/svg/fondo2_1.svg" alt="Fondo" class="svg-wave">
+    </div>
+
+    <div class="habilidades-content">
+        <div class="left-side">
+            <img src="src/svg/mago.svg" alt="mago-nube" class="mago-img">
+            <div class="aura-mago"></div>
+        </div>
+
+            
+
+
+
+        <div class="right-side">
+            <div class="parte-superior">
+                <div class="bton-anterior" id="btn-prev" style="display: none; cursor: pointer;">
+                    <img src="src/svg/play1.svg" alt="anterior" style="width: 60px; transform: rotate(180deg);">
+                </div>
+
+                <div class="titulo-habilidades">
+                    <span>HABILIDADES</span>
+                    <h2 id="main-title">TECNICAS</h2>
+                </div>
+
+                <div class="bton-siguiente" id="btn-next" style="cursor: pointer;">
+                    <img src="src/svg/play1.svg" alt="siguiente" style="width: 60px;">
+                </div>
+            </div>
+
+            <div id="tecnicas-container" class="botones-habilidades">
+                <div class="skill-icon ps" data-skill="photoshop" title="Photoshop">
+                        <img src="src/svg/photoshop.svg" alt="Ps">
+                    </div>
+                    <div class="skill-icon ai" data-skill="illustrator" title="Illustrator">
+                        <img src="src/svg/illustrator.svg" alt="Ai">
+                    </div>
+                    <div class="skill-icon ae" data-skill="aftereffects" title="After Effects">
+                        <img src="src/svg/aftereffects.svg" alt="Ae">
+                    </div>
+                    <div class="skill-icon an" data-skill="animate" title="Animate">
+                        <img src="src/svg/animate.svg" alt="An">
+                    </div>
+                    <div class="skill-icon fi" data-skill="figma" title="Figma">
+                        <img src="src/svg/figma.svg" alt="Fi">
+                    </div>
+                    <div class="skill-icon vs" data-skill="vscode" title="VS Code">
+                        <img src="src/svg/vscode.svg" alt="Vs">
+                    </div>
+                </div>
+
+            <div id="blandas-container" class="botones-habilidades" style="display: none;">
+                <div class="skill-icon soft" data-skill="equipo">
+                    <img src="src/svg/todosparauno.svg">
+                    <span class="label-soft">TRABAJO EN EQUIPO</span>
+                </div>
+                <div class="skill-icon soft" data-skill="conflictos">
+                    <img src="src/svg/resolucion.svg">
+                    <span class="label-soft">RESOLUCIÓN DE CONFLICTOS</span>
+                </div>
+                    <div class="skill-icon soft" data-skill="curioso">
+                    <img src="src/svg/curioso.svg">
+                    <span class="label-soft">EMPATICO Y CURIOSO</span>
+                </div>
+                    <div class="skill-icon soft" data-skill="liderazgo">
+                    <img src="src/svg/events.svg">
+                    <span class="label-soft">LIDERAZGO PARA EVENTOS</span>
+                </div>
+            </div>
+
+            <div class="contenidos-info">
+                <div class="subtitulo" id="skill-title">INFO</div>
+                <div class="contenido-texto" id="skill-desc">Descubre las habilidades que tengo</div>
+            </div>
+        </div>
+
+
+
+
+    </div>
+</section>
+
+
+
+<section class="seccion-formacion">
+    <h2 class="titulo-seccion-form">FORMACION</h2>
+
+    <div class="formacion-container">
+        <div class="left-formacion">
+            <div class="formacion-items">
+                <div class="item-form">
+                    <img src="src/svg/clock.svg" alt="clock" class="icon-form">
+                    <span>Lic. Ingenieria de Sistemas</span>
+                </div>
+                <div class="item-form">
+                    <img src="src/svg/clock.svg" alt="clock" class="icon-form">
+                    <span>Tec. Informatica Industrial</span>
+                </div>
+                <div class="item-form">
+                    <img src="src/svg/clock.svg" alt="clock" class="icon-form">
+                    <span>Tec. Diseño Grafico</span>
+                </div>
+                <div class="item-form">
+                    <img src="src/svg/checked.svg" alt="check" class="icon-form">
+                    <span>Tec. Superior en Idioma Ingles</span>
+                </div>
+            </div>
+
+            <div class="formacion-buttons">
+                <div class="btn-form-container">
+                    <a href="src/pdf/titulos.pdf" target="_blank" class="btn-text">
+                        Revisar Titulos
+                    </a>
+                    <a href="src/pdf/titulos.pdf" download="Titulos_Saul_Sinani.pdf" class="btn-icon-download">
+                        <img src="src/svg/download1.svg" alt="Descargar">
+                    </a>
+                </div>
+
+                <div class="btn-form-container">
+                    <a href="src/pdf/certificaciones.pdf" target="_blank" class="btn-text">
+                        Revisar Certificaciones
+                    </a>
+                    <a href="src/pdf/certificaciones.pdf" download="Certificaciones_Saul_Sinani.pdf" class="btn-icon-download">
+                        <img src="src/svg/download1.svg" alt="Descargar">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-formacion">
+            <img src="src/svg/sistemas.svg" id="display-mano" alt="formacion-mano" class="mano-img-dinamica">
+        </div>
+    </div>
+</section>
+
+
+<section class="seccion-experiencia">
+    <div class="fondo-ciudadconchavo">
+        <img src="src/svg/chavo.svg" alt="Experiencia Laboral" class="img-experiencia-full">
+    </div>
+</section>
+
+<section class="seccion-trabajo">
+    <div class="fondo-creacion-adan">
+        <img src="src/svg/creacionadan_2.svg" alt="creacionadantrabajo" class="img-creacionada-full">
+    </div>
+</section>
+
+
+<section class="seccion-galeria-proyectos">
+    <div class="contenedor-galeria-full">
+        <img src="src/svg/city_2.svg" alt="Mis Proyectos" class="img-proyectos-overlay">
+    </div>
+</section>
+
+
+
+    
+    <!-- ESTO ES EL FOOTER -->
+    <div id="footer-placeholder"></div>
+
+<script>
+    // Función para cargar el footer
+    fetch('VISTA/footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        })
+        .catch(error => console.error('Error al cargar el footer:', error));
+</script>
+<script>
+function copyEmailManual(button) {
+    const email = "slsc123panic@gmail.com";
+    const iconContainer = document.getElementById('email-icon');
+    
+    // Guardamos el HTML original (la imagen <img...>)
+    const originalContent = iconContainer.innerHTML;
+
+    navigator.clipboard.writeText(email).then(() => {
+        // Cambiamos el contenido por el check
+        iconContainer.innerHTML = "✔"; 
+        iconContainer.classList.add('check-active');
+        
+        // Volvemos a colocar la imagen original después de 1.5 segundos
+        setTimeout(() => {
+            iconContainer.innerHTML = originalContent;
+            iconContainer.classList.remove('check-active');
+        }, 1500);
+    });
+}
+
+function selectText(element) {
+    const range = document.createRange();
+    range.selectNodeContents(element);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+}
+</script>
+
+
+<!-- ACCION BOTONES NUBE -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+    // ... (Tu diccionario skillData se mantiene igual)
+    const skillData = {
+        "photoshop": { titulo: "ADOBE PHOTOSHOP", texto: "Doy efectos y retoques...", imagen: "src/svg/zafiro_1.svg" },
+        "illustrator": { titulo: "ADOBE ILLUSTRATOR", texto: "Vectorizo cualquier figura...", imagen: "src/svg/dobi.svg" },
+        "aftereffects": { titulo: "AFTER EFFECTS", texto: "Doy animacion a figuras...", imagen: "src/svg/fancy2.svg" },
+        "animate": { titulo: "ADOBE ANIMATE", texto: "Creo personajes 2D...", imagen: "src/svg/dobiwork3.svg" },
+        "figma": { titulo: "FIGMA y ADOBE Xd", texto: "Diseño interfaces en equipo...", imagen: "src/svg/zafirowork.svg" },  
+        "vscode": { titulo: "JS, CSS HTML...", texto: "Desarrollo aplicaciones android...", imagen: "src/svg/fancywork.svg" }
+    };
+
+    const skillButtons = document.querySelectorAll("#tecnicas-container .skill-icon");
+    const displayTitle = document.getElementById("skill-title");
+    const displayDesc = document.getElementById("skill-desc");
+    const displayMago = document.querySelector(".mago-img");
+
+    skillButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            const skillKey = button.getAttribute("data-skill");
+            const data = skillData[skillKey];
+
+            if (data) {
+                displayTitle.textContent = data.titulo;
+                displayDesc.textContent = data.texto;
+                
+                // --- INICIO DE ANIMACIÓN ---
+                displayMago.classList.remove('mago-animar');
+                void displayMago.offsetWidth; // Truco para resetear la animación CSS
+                displayMago.src = data.imagen;
+                displayMago.classList.add('mago-animar');
+                // --- FIN DE ANIMACIÓN ---
+
+                const activeColor = window.getComputedStyle(button).backgroundColor;
+                displayTitle.style.color = activeColor;
+            }
+        });
+    });
+});
+</script>
+
+<script>
+ document.addEventListener("DOMContentLoaded", () => {
+    const btnNext = document.getElementById('btn-next');
+    const btnPrev = document.getElementById('btn-prev');
+    const magoImg = document.querySelector('.mago-img');
+    const displayTitle = document.getElementById("skill-title");
+    const displayDesc = document.getElementById("skill-desc");
+    // ... (tus otros selectores)
+
+    const softSkillData = {
+        "equipo": { titulo: "TRABAJO EN EQUIPO", texto: "Colaboro activamente...", imagen: "src/svg/todosporuno.svg" },
+        "conflictos": { titulo: "RESOLUCIÓN DE CONFLICTOS", texto: "Capacidad para mediar...", imagen: "src/svg/resolucionConflictos.svg" },
+        "curioso": { titulo: "EMPÁTICO Y CURIOSO", texto: "Busco entender al usuario...", imagen: "src/svg/curiosoEmpatico.svg" },
+        "liderazgo": { titulo: "LIDERAZGO PARA EVENTOS", texto: "Organización y guía...", imagen: "src/svg/eventshappy.svg" }
+    };
+
+    // Aplicar animación también a las habilidades blandas
+    document.querySelectorAll("#blandas-container .skill-icon").forEach(button => {
+        button.addEventListener("click", () => {
+            const skillKey = button.getAttribute("data-skill");
+            const data = softSkillData[skillKey];
+            if (data) {
+                displayTitle.textContent = data.titulo;
+                displayDesc.textContent = data.texto;
+
+                // --- ANIMACIÓN PARA BLANDAS ---
+                magoImg.classList.remove('mago-animar');
+                void magoImg.offsetWidth; 
+                magoImg.src = data.imagen;
+                magoImg.classList.add('mago-animar');
+            }
+        });
+    });
+
+    // También al cambiar entre pestañas técnicas/blandas
+    const animateTabChange = (newImg) => {
+        magoImg.classList.remove('mago-animar');
+        void magoImg.offsetWidth;
+        magoImg.src = newImg;
+        magoImg.classList.add('mago-animar');
+    };
+
+    btnNext.addEventListener('click', () => {
+        // ... (tu lógica de cambio de textos)
+        animateTabChange("src/svg/fancydesigner.svg");
+        // ... (display flex/none de contenedores)
+    });
+    
+    btnPrev.addEventListener('click', () => {
+        animateTabChange("src/svg/mago.svg");
+    });
+});
+</script>
+
+
+
+<script>
+ document.addEventListener("DOMContentLoaded", () => {
+    const btnNext = document.getElementById('btn-next');
+    const btnPrev = document.getElementById('btn-prev');
+    const mainTitle = document.getElementById('main-title');
+    const tecnicasCont = document.getElementById('tecnicas-container');
+    const blandasCont = document.getElementById('blandas-container');
+    const magoImg = document.querySelector('.mago-img');
+    const displayTitle = document.getElementById("skill-title");
+    const displayDesc = document.getElementById("skill-desc");
+
+    // Datos para el cambio de SECCIÓN
+    const sectionStates = {
+        tecnicas: {
+            title: "TECNICAS",
+            mago: "src/svg/mago.svg", 
+            desc: "Descubre las habilidades técnicas que tengo"
+        },
+        blandas: {
+            title: "BLANDAS",
+            mago: "src/svg/fancydesigner.svg", // Fancy con el lápiz
+            desc: "Habilidades interpersonales y de gestión"
+        }
+    };
+
+    // Datos específicos de las HABILIDADES BLANDAS
+    const softSkillData = {
+        "equipo": {
+            titulo: "TRABAJO EN EQUIPO",
+            texto: "Colaboro activamente para lograr objetivos comunes, aportando soluciones creativas.",
+            imagen: "src/svg/todosporuno.svg"
+        },
+        "conflictos": {
+            titulo: "RESOLUCIÓN DE CONFLICTOS",
+            texto: "Capacidad para mediar y encontrar puntos de acuerdo en situaciones difíciles.",
+            imagen: "src/svg/resolucionConflictos.svg"
+        },
+        "curioso": {
+            titulo: "EMPÁTICO Y CURIOSO",
+            texto: "Siempre busco entender al usuario y aprender nuevas tendencias de diseño.",
+            imagen: "src/svg/curiosoEmpatico.svg"
+        },
+        "liderazgo": { // Asegúrate de que el data-skill en el HTML coincida
+            titulo: "LIDERAZGO PARA EVENTOS",
+            texto: "Organización y guía de equipos para la ejecución exitosa de proyectos y eventos.",
+            imagen: "src/svg/eventshappy.svg"
+        }
+    };
+
+// Selección de elementos adicionales
+const habilidadesSpan = document.querySelector('.titulo-habilidades span');
+
+// Función para IR A BLANDAS
+btnNext.addEventListener('click', () => {
+    mainTitle.textContent = sectionStates.blandas.title;
+    
+    // Ajuste de márgenes para BLANDAS
+    mainTitle.style.marginLeft = "5px";
+    habilidadesSpan.style.marginLeft = "5px"; // Alineamos también el prefijo
+    
+    magoImg.src = sectionStates.blandas.mago;
+    tecnicasCont.style.display = 'none';
+    blandasCont.style.display = 'flex';
+    btnNext.style.display = 'none';
+    btnPrev.style.display = 'block';
+    displayTitle.textContent = "INFO";
+    displayDesc.textContent = sectionStates.blandas.desc;
+    
+    // Si usas la función de animación que definimos antes
+    if (typeof animateTabChange === 'function') {
+        animateTabChange(sectionStates.blandas.mago);
+    }
+});
+
+// Función para VOLVER A TÉCNICAS
+btnPrev.addEventListener('click', () => {
+    mainTitle.textContent = sectionStates.tecnicas.title;
+    
+    // Resetear márgenes a su posición original
+    mainTitle.style.marginLeft = "0px";
+    habilidadesSpan.style.marginLeft = "0px";
+    
+    magoImg.src = sectionStates.tecnicas.mago;
+    tecnicasCont.style.display = 'flex';
+    blandasCont.style.display = 'none';
+    btnNext.style.display = 'block';
+    btnPrev.style.display = 'none';
+    displayTitle.textContent = "INFO";
+    displayDesc.textContent = sectionStates.tecnicas.desc;
+
+    if (typeof animateTabChange === 'function') {
+        animateTabChange(sectionStates.tecnicas.mago);
+    }
+});
+    // Asignar eventos a los botones de habilidades blandas
+    // (Añadimos este selector para que los nuevos botones también funcionen)
+    document.querySelectorAll("#blandas-container .skill-icon").forEach(button => {
+        button.addEventListener("click", () => {
+            const skillKey = button.getAttribute("data-skill");
+            const data = softSkillData[skillKey];
+            if (data) {
+                displayTitle.textContent = data.titulo;
+                displayDesc.textContent = data.texto;
+                magoImg.src = data.imagen;
+            }
+        });
+    });
+});
+</script>
+<!-- CAMBIO DE MANOS FORMACION -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const imagenMano = document.getElementById('display-mano');
+    const manos = [
+        "src/svg/sistemas.svg",
+        "src/svg/informatica.svg",
+        "src/svg/diseno.svg",
+        "src/svg/ingles.svg"
+    ];
+    
+    let indiceActual = 0;
+
+    const cambiarImagenConAnimacion = () => {
+        // 1. Quitamos la clase para poder reiniciarla
+        imagenMano.classList.remove('mago-animar-izquierda');
+        
+        // Forzamos un pequeño reflow (truco para que el navegador reinicie el CSS)
+        void imagenMano.offsetWidth;
+
+        // 2. Cambiamos el índice y la ruta
+        indiceActual = (indiceActual + 1) % manos.length;
+        imagenMano.src = manos[indiceActual];
+
+        // 3. Cuando la nueva imagen cargue, disparamos la entrada desde la izquierda
+        imagenMano.onload = () => {
+            imagenMano.classList.add('mago-animar-izquierda');
+        };
+    };
+
+    // Iniciamos el ciclo cada 4 segundos
+    setInterval(cambiarImagenConAnimacion, 4000);
+
+    // Lanzamos la primera animación al cargar la página
+    imagenMano.classList.add('mago-animar-izquierda');
+});
+</script>
+
+</body>
+</html>

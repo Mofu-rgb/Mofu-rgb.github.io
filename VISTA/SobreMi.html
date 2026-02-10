@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí - Saúl Siñani</title>
+    <link rel="stylesheet" href="css/portafolio.css">
+    <link rel="stylesheet" href="../css/sobre-mi.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="about-page">
+
+<header class="about-header">
+    <div class="line"></div> <h1>ABOUT ME</h1>
+    <div class="line"></div> </header>
+    
+    <div>
+
+    </div>
+
+   <main class="about-container">
+    <div class="tabs">
+        <a href="../index.html" class="tab-link">
+                <div class="tab-item" data-target="home">
+                    <div class="icon"><img src="../src/svg/casita.svg" alt="home"></div>
+                </div>
+            </a>
+        <div class="tab-item active" data-target="yo">
+            <div class="icon"><img src="../src/svg/humano.svg" alt="yo"></div>
+            <div class="text">Yo</div>
+        </div>
+        <div class="tab-item" data-target="objetivo">
+            <div class="icon"><img src="../src/svg/objetivo.svg" alt="objetivo"></div>
+            <div class="text">Objetivo</div>
+        </div>
+        <div class="tab-item" data-target="valores">
+            <div class="icon"><img src="../src/svg/valores.svg" alt="valores"></div>
+            <div class="text">Valores</div>
+        </div>
+        <div class="tab-item" data-target="mision">
+            <div class="icon"><img src="../src/svg/mision.svg" alt="mision"></div>
+            <div class="text">Misión</div>
+        </div>
+        <div class="tab-item" data-target="vision">
+            <div class="icon"><img src="../src/svg/visionojito.svg" alt="vision"></div>
+            <div class="text">Visión</div>
+        </div>
+    </div>
+
+    <div class="tarjeta-wrapper">
+        <div class="tarjeta">
+            <div class="left-content">
+                <h2 id="tab-title">YO</h2>
+                <p id="tab-text">Soy un freelancer boliviano que crea y diseña sistemas informáticos , a 1 pesito nomás, yaaa!!.  Apesar de haber estudiado Lic. Ingenieria de Sistemas me identifico mas como un diseñador Gráfico. Alguien que es capaz de crear cualquier cosa con tan solo imaginarlo.</p>
+            </div>
+        </div>
+        <div class="circle-container">
+            <div class="circle">
+                <img id="tab-image" src="../src/svg/personajeVision.svg" alt="Personaje">
+            </div>
+        </div>
+    </div>
+</main>
+
+<div id="footer-placeholder"></div>
+
+
+
+
+<script>
+    // Función para cargar el footer
+    fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        })
+        .catch(error => console.error('Error al cargar el footer:', error));
+</script>
+
+
+
+
+
+
+
+<script>
+
+    const contentData = {
+    // home: {
+    //     title: "Inicio",
+    //     text: "Bienvenido a mi portafolio creativo.",
+    //     img: "../src/svg/personajeVision.svg"
+    // },
+    yo: {
+        title: "YO",
+        text: "Soy un freelancer boliviano que crea y diseña sistemas informáticos , a 1 pesito nomás, yaaa!!.  Apesar de haber estudiado Lic. Ingenieria de Sistemas me identifico mas como un diseñador Gráfico. Alguien que es capaz de crear cualquier cosa con tan solo imaginarlo.",
+        img: "../src/svg/personajeVision.svg"
+    },
+    objetivo: {
+        title: "OBJETIVO",
+        text: "Convertir la imaginación en diseños reales a traves de herramientas digitales y estrategias que son  planeados junto al cliente.",
+        img: "../src/svg/objetivoforma.svg"
+    },
+    valores: {
+            title: "VALORES",
+            // Usamos una lista HTML para que se vea ordenado
+            text: `
+                <ul class="valores-list">
+                    <li>Compromiso</li>
+                    <li>Respeto a las diferencias de opinión</li>
+                    <li>Puntualidad</li>
+                    <li>Aprendizaje continuo</li>
+                    <li>Reciprocidad</li>
+                </ul>
+            `,
+            img: "../src/svg/valoresForma.svg"
+        },
+
+        mision: {
+            title: "MISIÓN",
+            // Usamos una lista HTML para que se vea ordenado
+            text: ` Volver lo imaginario en realidad, no solo mostrando un buen diseño visual sino aplicando emociones en cada proyecto`,
+            img: "../src/svg/misionForma.svg"
+        },
+
+        vision: {
+            title: "VISIÓN",
+            // Usamos una lista HTML para que se vea ordenado
+            text: `Crear un estudio donde la animación demuestre no solo un buen estilo, también alma y sentimientos`,
+            img: "../src/svg/visionForma.svg"
+        }      
+
+
+    // Añade mision y vision siguiendo el mismo patrón...
+};
+
+const tabs = document.querySelectorAll('.tab-item');
+const titleElem = document.getElementById('tab-title');
+const textElem = document.getElementById('tab-text');
+const imgElem = document.getElementById('tab-image');
+
+tabs.forEach(tab => {
+    tab.addEventListener('click', (e) => {
+        const target = tab.getAttribute('data-target');
+    
+        // 1. Quitar clase active de todos y ponerla al actual
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        // 2. Lógica especial para Home
+        if (target === 'home') {
+            e.preventDefault(); // Detenemos la navegación instantánea
+            
+            setTimeout(() => {
+                window.location.href = "../index.html"; // Navega después de 200ms
+            }, 200);
+            return; 
+        }
+        
+
+        // 3. Cambiar contenido para los demás tabs
+        const data = contentData[target];
+        if (data) {
+            titleElem.textContent = data.title;
+            textElem.innerHTML = data.text;
+            imgElem.src = data.img;
+        }
+    });
+});
+</script>
+
+
+
+
+</body>
+</html>

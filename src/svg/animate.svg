@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 76.9 75.25">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #290601;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: #f94123;
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" width="76.9" height="75.25"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="Group_2336" data-name="Group 2336">
+      <g class="cls-4">
+        <g id="Group_22" data-name="Group 22">
+          <path id="Path_29" data-name="Path 29" class="cls-1" d="M39.27,75.25h-1.65C16.85,75.36-.09,58.6-.19,37.82-.3,17.04,16.46.11,37.24,0c.13,0,.26,0,.39,0h1.65c20.78-.11,37.71,16.65,37.82,37.43.11,20.78-16.65,37.71-37.43,37.82-.13,0-.26,0-.39,0"/>
+          <path id="Path_30" data-name="Path 30" class="cls-3" d="M34,55.17l-2.9-9.73-11.1.14-2.6,9.86-5.76-.15,9.68-35.17,7.36-.21,11.91,35.15-6.58.11ZM29.35,39.85l-4.29-14.43-3.66,14.57,7.95-.14Z"/>
+          <path id="Path_31" data-name="Path 31" class="cls-3" d="M65.86,55.54h-6.68v-18.96c-.1-.29-.22-.58-.36-.85-.95-1.56-3.87-1.68-5.65-1.54-.4.03-2.6.4-2.6.71v20.64h-7.42v-24.13c5.82-2.57,17.85-3.44,21.78,2.09.39.59.7,1.24.92,1.92v20.12Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 61.65 58.59">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #d9e8fc;
+        stroke-miterlimit: 10;
+        stroke-width: 2.83px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path id="Path_8" data-name="Path 8" class="cls-1" d="M40.41,41.94v5.23c0,5.53-4.98,10.01-11.12,10.01H12.54c-6.14,0-11.12-4.48-11.12-10.01v-18.04c0-5.53,4.98-10.01,11.12-10.01h6.09"/>
+    <rect id="Rectangle_7" data-name="Rectangle 7" class="cls-1" x="21.24" y="1.42" width="38.99" height="38.07" rx="10.01" ry="10.01"/>
+  </g>
+</svg>

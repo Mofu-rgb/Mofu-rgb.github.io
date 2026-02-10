@@ -1,0 +1,143 @@
+
+/* FOOTER - FINAL DE PÁGINA */
+.footer {
+    width: 100%;
+    margin-top: 400px; /* Reducido de 400px para que no sea excesivo */
+    background-color: #000033;
+    flex-shrink: 0; /* Evita que el footer se aplaste */
+    margin-top: 400px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    position: relative;
+    min-height: 160px;
+    max-height: 180px ;
+}
+
+.footer-line {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #0055ff;
+    z-index: 1;
+}
+.footer-line.top { top: 58%; }
+.footer-line.bottom { bottom: 20px; }
+
+.footer-group {
+    display: flex;
+    gap: 80px;
+    flex: 1;
+    justify-content: center;
+    z-index: 2;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+}
+
+.icon-link {
+    transition: transform 0.3s ease;
+    margin-bottom: 25px; /* Ajustado para la línea azul */
+    z-index: 5;
+}
+
+.icon-link:hover { transform: translateY(-5px) scale(1.1); }
+.icon-link img { width: 45px; height: 45px; }
+
+.text-link {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 2px 8px;
+    background-color: #000033;
+    z-index: 5;
+}
+
+.footer-center { margin: 0 30px; z-index: 10; }
+/* Contenedor del círculo */
+/* Contenedor del círculo */
+.footer-circle {
+    width: 260px;
+    height: 260px;
+    background-color: #b3a2ff;
+    border-radius: 50%;
+    border: 6px solid #000033;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; 
+    overflow: hidden;
+    position: relative;
+    top: -60px;
+}
+
+/* Estilo base para las imágenes animadas */
+.slide-img {
+    width: 92%;
+    height: auto;
+    position: absolute; 
+    /* Bajamos la imagen 10px del borde inferior para ocultar el corte */
+    bottom: -10px; 
+    opacity: 0;
+    animation: rotateImages 6s infinite;
+    /* Suaviza el movimiento del SVG */
+    will-change: transform, opacity;
+}
+
+/* Tiempos de la animación */
+/* Imagen 1: sigueme.svg */
+.slide-img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+/* Imagen 2: observa.svg */
+.slide-img:nth-child(2) {
+    animation-delay: 2s;
+}
+
+/* Imagen 3: megusta.svg */
+.slide-img:nth-child(3) {
+    animation-delay: 4s;
+}
+
+/* Definición de la animación */
+@keyframes rotateImages {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    5% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    30% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    35% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 0;
+    }
+}
+.footer-circle img { width: 92%; height: auto; }
+
+.footer-copy {
+    background-color: #000022;
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+    padding: 16px;
+    font-size: 10px;
+}

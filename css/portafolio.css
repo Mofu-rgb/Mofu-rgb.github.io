@@ -1,0 +1,881 @@
+:root {
+    --purple: #3b1fb1;
+    --purple-dark: #2a1682; /* Color oscuro para la sección del icono */
+    --bg-light: #D9E8FC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden; /* Corta cualquier contenido que sobresalga horizontalmente */
+    width: 100%;
+}
+
+/* Contenedor Principal */
+.hero-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5%;
+    margin-top: 80px;
+    margin-left: 10px;
+    flex-direction: column;
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 1500px;
+    gap: 40px;
+}
+
+.left-content {
+    flex: 1.5;
+}
+
+
+/* Área de Título y Botón Play */
+.main-header-area {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.titulo-img {
+    max-width: 700px;
+    height: auto;
+}
+
+.play-btn {
+    width: 60px;
+    height: 60px;
+    margin-top: 80px;
+    transition: transform 0.2s;
+}
+
+.play-btn:hover {
+    transform: scale(1.2);
+}
+
+/* --- ESTILO DE BOTONES --- */
+.action-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+/* Estilo exacto de la imagen para el Email */
+.email-copy-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: var(--purple);
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+}
+
+.email-text {
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 1rem;
+    user-select: all;
+    cursor: text;
+}
+
+.copy-action-btn {
+    background-color: var(--purple-dark);
+    border: none;
+    /* Eliminamos el padding lateral variable y fijamos un ancho */
+    padding: 0; 
+    width: 60px; /* Ancho fijo para que no se mueva */
+    height: 50px; /* Altura fija que combine con el texto */
+    cursor: pointer;
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0; /* Evita que el botón se aplaste */
+}
+
+.icon-container {
+    width: 24px;  /* Espacio reservado para el icono o el check */
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.check-active {
+    color: #00ff88 !important;
+    transform: scale(1.3);
+}
+
+/* Botón de CV (Estándar) */
+.btn-primary {
+    text-decoration: none;
+    color: white;
+    background-color: var(--purple);
+    padding: 12px 0 12px 25px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.icon-separator-static {
+    margin-left: 20px;
+    padding: 10px 20px;
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Personaje */
+.right-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-character {
+    max-width: 85%;
+    height: auto;
+    filter: drop-shadow(0px 15px 30px rgba(0,0,0,0.15));
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+    .content-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main-header-area {
+        flex-direction: column;
+        align-items: center;
+    }
+    .play-btn {
+        margin-top: 20px;
+    }
+    .action-buttons {
+        flex-direction: column;
+    }
+}
+
+.svg-icon {
+    width: 20px;
+    height: 20px;
+    display: block;
+    filter: brightness(0) invert(1); 
+    transition: all 0.3s ease;
+}
+
+/* Cuando el copiado es exitoso, el icono se vuelve verde */
+.check-active .svg-icon {
+    filter: none; /* Quitamos el filtro blanco para usar el color del texto si es necesario */
+}
+/* Ajuste para que el check no mueva nada */
+.check-active {
+    color: #00ff88 !important;
+    transform: scale(1.1); /* Reducimos un poco el scale para seguridad */
+}
+
+/* Contenedor del botón CV */
+.cv-download-wrapper {
+    display: flex;
+    align-items: center;
+    
+    background-color: var(--purple);
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+}
+
+/* Estilo para el texto "Revisar CV" */
+.cv-text-link {
+    text-decoration: none;
+    color: white;
+    padding: 12px 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.cv-text-link:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Efecto sutil al pasar el mouse */
+}
+
+/* Área oscura del icono de descarga */
+.download-action-btn {
+    background-color: var(--purple-dark);
+    border: none;
+    width: 60px; /* Ancho fijo para evitar cambios de tamaño */
+    height: 50px; /* Altura que coincide con el texto */
+    cursor: pointer;
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none; /* Quita subrayado si es <a> */
+}
+
+.download-action-btn:hover .svg-icon {
+    transform: translateY(3px); /* Pequeña animación de descarga al pasar el mouse */
+}
+
+
+
+
+/* --- SECCIÓN HABILIDADES (CORREGIDA) --- */
+.seccion-habilidades {
+    position: relative;
+    width: 100%;
+    /* Aumentamos el max-width para que la onda tenga más espacio lateral */
+    max-width: 1980px; 
+    margin: 240px auto; 
+    /* Aumentamos la altura mínima para que el SVG no se aplaste */
+    min-height: 650px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+/* Capa del Fondo SVG */
+.onda-bg {
+    position: absolute;
+
+    width: 140%;
+    height: 140%;
+    z-index: 1;
+}
+
+.svg-wave {
+    width: 100%;
+    height: 100%;
+    /* fill estira el SVG. Si se ve raro, prueba con 'cover' */
+    object-fit: fill; 
+}
+
+/* Capa del Contenido */
+.habilidades-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    /* Aumentamos los paddings para empujar el contenido hacia adentro 
+       y dejar que la onda respire en los bordes */
+    padding: 100px 100px; 
+    align-items: center;
+    gap: 60px;
+}
+
+/* Contenedor del personaje */
+.left-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Los pies siempre tocan el suelo */
+    position: relative;
+    /* Aumentamos la altura para que personajes altos quepan */
+    height: 600px; 
+    /* Quitamos el overflow hidden para que si el cartel es muy alto se vea, 
+       pero controlamos el tamaño con la imagen */
+    overflow: visible; 
+}
+
+.mago-img {
+    width: auto;
+    /* Ajusta este valor según qué tan grande quieras al personaje */
+    max-width: 500px; 
+    height: auto;
+    /* Limitamos la altura total para que no choque con el techo de la web */
+    max-height: 550px; 
+    
+    object-fit: contain;
+    z-index: 2;
+    filter: drop-shadow(0 15px 25px rgba(0,0,0,0.2));
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+/* El aura debe estar fija en los pies */
+.aura-mago {
+    position: absolute;
+    bottom: 0px; /* Pegada abajo */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 40px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    filter: blur(20px);
+    z-index: 1;
+}
+
+.mago-img:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+.aura-mago {
+    position: absolute;
+    bottom: 30px;
+    width: 220px;
+    height: 35px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 50%;
+    filter: blur(15px);
+    z-index: -1;
+}
+
+/* Lado Derecho: Textos e Iconos */
+.right-side {
+    flex: 1.5;
+    color: white;
+}
+
+.parte-superior {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.titulo-habilidades {
+    text-align: center;
+}
+.titulo-habilidades span {
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-left: 90px;
+}
+
+.titulo-habilidades h2 {
+    font-size: 3.8rem;
+    font-weight: 900;
+    line-height: 0.9;
+    margin: 0;
+    margin-left: 90px;
+}
+
+/* Botones de Iconos */
+.botones-habilidades {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 35px 0;
+}
+
+.skill-icon {
+    position: relative; /* 👈 ¡ESTO ES VITAL! Sin esto, el texto flota a cualquier lado */
+    width: 95px;
+    height: 95px;
+    background-color: #D9E8FC;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.skill-icon span{
+    padding: 10px 10px;
+}
+
+.skill-icon img {
+    width: 65px;
+    height: 65px;
+}
+
+/* Colores dinámicos al pasar el mouse (Hover) */
+
+/* Photoshop - Azul */
+.skill-icon.ps:hover {
+    background-color: #31A8FF;
+    box-shadow: 0 12px 30px rgba(49, 168, 255, 0.5);
+    border-color: #001E36;
+}
+
+/* Illustrator - Dorado/Naranja */
+.skill-icon.ai:hover {
+    background-color: #FF9A00;
+    box-shadow: 0 12px 30px rgba(255, 154, 0, 0.5);
+    border-color: #331A00;
+}
+
+/* After Effects - Morado suave */
+.skill-icon.ae:hover {
+    background-color: #CF96FD;
+    box-shadow: 0 12px 30px rgba(207, 150, 253, 0.5);
+    border-color: #2D004D;
+}
+
+/* Animate - Rojo/Naranja fuerte */
+.skill-icon.an:hover {
+    background-color: #FB0E00;
+    box-shadow: 0 12px 30px rgba(251, 14, 0, 0.5);
+    border-color: #4D0500;
+}
+
+/* Figma - Multicolor (usaremos el púrpura de su logo) */
+.skill-icon.fi:hover {
+    background-color: #A259FF;
+    box-shadow: 0 12px 30px rgba(162, 89, 255, 0.5);
+    border-color: #1E0044;
+}
+
+/* VS Code - Azul oscuro */
+.skill-icon.vs:hover {
+    background-color: #007ACC;
+    box-shadow: 0 12px 30px rgba(0, 122, 204, 0.5);
+    border-color: #002D4D;
+}
+
+/* Botón Siguiente */
+.bton-siguiente img {
+    width: 60px;
+    transition: transform 0.3s;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.bton-siguiente:hover img {
+    transform: translateX(8px) scale(1.5);
+}
+
+/* Bloque de Información */
+.contenidos-info .subtitulo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+    text-align: center;
+}
+
+.contenidos-info .contenido-texto {
+    font-size: 1.15rem;
+    opacity: 0.85;
+    text-align: center;
+}
+
+/* Transiciones suaves para los cambios de contenido */
+.mago-img, #skill-title, #skill-desc {
+    transition: all 0.4s ease;
+}
+
+/* Clase para resaltar el botón seleccionado (opcional) */
+.skill-icon.selected {
+    border: 3px solid white;
+    transform: scale(1.1);
+}
+
+
+
+
+.label-soft {
+    display: block;    /* 👈 Se comporta como un bloque */
+    margin-top: 15px;  /* 👈 Espacio entre el círculo y el texto */
+    position: static;  /* 👈 IMPORTANTE: vuelve al flujo normal */
+    transform: none;   /* Ya no necesita el truco del translateX */
+    left: auto;
+    
+    white-space: normal; /* Permite que el texto largo salte de línea si es necesario */
+    max-width: 120px;    /* Evita que una etiqueta muy larga ensanche todo */
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+}
+/* Ajustamos el contenedor de los iconos blandos */
+.botones-habilidades {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; /* 👈 Aumentamos el espacio entre iconos para que los textos no se choquen */
+    flex-wrap: wrap;
+    margin: 35px 0 80px 0; /* 👈 Aumentamos el margen inferior para que el texto no tape la "INFO" */
+}
+
+/* Busca esta sección en tu CSS y reemplázala */
+.skill-icon.soft {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    height: auto; /* 👈 Permitimos que la altura crezca con el texto */
+    background: none; /* Quitamos el fondo del contenedor para dárselo solo al círculo */
+    border: none;
+}
+/* Estilo para el círculo del icono en habilidades blandas */
+.skill-icon.soft img {
+    width: 95px;  /* El tamaño que tenías antes */
+    height: 95px;
+    background-color: #d9e8fc; /* El color oscuro de fondo */
+    border-radius: 50%;
+    padding: 15px; /* Espacio interno para que el SVG no toque los bordes */
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.4s ease;
+}
+
+/* Definimos la animación de entrada */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Aplicamos la transición suave para cambios de SRC */
+.mago-img {
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    /* Esta clase la activaremos con JS */
+}
+
+.mago-animar {
+    animation: fadeInScale 0.5s forwards;
+}
+
+.skill-icon {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.skill-icon:hover {
+    transform: translateY(-10px) scale(1.1);
+}
+
+/* Animación cuando aparecen los botones al cambiar de sección */
+.botones-habilidades {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#main-title {
+    transition: margin-left 0.3s ease, color 0.3s ease;
+    /* Tus otros estilos (font-size, etc) */
+}
+
+/* Suaviza el movimiento del título y el prefijo */
+.titulo-habilidades h2, 
+.titulo-habilidades span {
+    transition: margin-left 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: block; /* Asegura que el margen funcione correctamente */
+}
+
+
+/* FOrmacion de seccion */
+
+.seccion-formacion {
+    margin-top: -60;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.titulo-seccion-form {
+    font-family: 'Montserrat', sans-serif;
+    color: #3b169b;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.formacion-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.left-formacion {
+    text-align: left;
+    flex: 1;
+}
+
+.item-form {
+    border-color: #001E36;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    color: #555;
+}
+
+.icon-form {
+    width: 30px;
+}
+
+.formacion-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.formacion-buttons img{
+    width: 40px;
+}
+/* Contenedor que agrupa texto e icono */
+.btn-form-container {
+    display: flex;
+    align-items: center;
+    background-color: var(--purple);
+    border-radius: 10px;
+    overflow: hidden; /* Corta los bordes para que los hijos hereden el redondeado */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-form-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(59, 31, 177, 0.3);
+}
+
+/* Estilo del texto (Abrir) */
+.btn-text {
+    padding: 12px 20px 12px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.btn-text:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilo del icono (Descargar) */
+.btn-icon-download {
+    background-color: var(--purple-dark);
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    transition: background 0.3s;
+    text-decoration: none;
+}
+
+.btn-icon-download:hover {
+    background-color: #201066; /* Un tono un poco más oscuro al descargar */
+}
+
+.btn-icon-download img {
+    width: 20px;
+    filter: brightness(0) invert(1); /* Asegura que el icono sea blanco */
+    transition: transform 0.3s ease;
+}
+
+.btn-icon-download:hover img {
+    transform: scale(1.2);
+}
+
+.btn-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--purple); /* Usando tu variable #3b1fb1 */
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(59, 31, 177, 0.3);
+}
+
+.btn-form:hover {
+    background-color: var(--purple-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(59, 31, 177, 0.4);
+}
+
+.btn-form img {
+    width: 20px;
+    filter: brightness(0) invert(1); /* Pone el icono de descarga en blanco */
+}
+/* Contenedor derecho de la mano */
+.right-formacion {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* FIJAMOS UNA ALTURA: Ajusta este valor (ej. 450px) según tu diseño */
+    height: 500px; 
+    min-height: 500px; /* Evita que el contenedor colapse */
+    position: relative;
+    overflow: hidden; /* Corta cualquier desborde */
+}
+
+/* La imagen de la mano */
+.mano-img-dinamica {
+    /* Limitamos el tamaño máximo para que nunca sea más grande que el contenedor */
+    max-width: 100%;
+    max-height: 100%;
+    
+    /* Mantiene la proporción sin estirar */
+    object-fit: contain; 
+    
+    /* Suavizamos el cambio */
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease;
+}
+
+/* Ajuste específico para sistemas.svg si sigue viéndose muy grande */
+.mano-img-dinamica[src*="sistemas.svg"] {
+    padding: 20px; /* Le da un "margen interno" para que se vea más pequeña que las otras */
+    transform: scale(0.9); /* Reducción visual sin afectar el layout */
+}
+
+/* chavo */
+.seccion-experiencia {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: block;
+    line-height: 0; /* Elimina espacio en blanco inferior */
+    
+}
+.fondo-ciudadconchavo {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+.img-experiencia-full {
+    width: 100vw;      /* Ocupa el 100% del ancho de la ventana del navegador */
+    height: auto;      /* Mantiene la proporción para que no se deforme el chavo */
+    display: block;
+    margin: 0;
+    
+    /* Si el SVG es muy pequeño internamente, esto lo obliga a escalar */
+    min-width: 100%; 
+    
+    /* Optimización para SVG grandes */
+    shape-rendering: auto;
+}
+
+
+.recurso-visual {
+
+    
+    /* Si quieres que tenga una altura fija pero cubra todo el ancho: */
+    height: 60vh; 
+       object-fit: cover; 
+       object-position: center;
+}
+
+/* Animación opcional para cuando el usuario llegue a esta sección */
+.recurso-visual {
+    animation: fadeInFull 1.2s ease-in-out forwards;
+}
+
+@keyframes fadeInFull {
+    from {
+        opacity: 0;
+        filter: brightness(1.5);
+    }
+    to {
+        opacity: 1;
+        filter: brightness(1);
+    }
+}
+
+/* CREACION ADAN */
+/* Sección contenedora */
+.seccion-trabajo {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    margin-right: 30px;
+    line-height: 0;   /* Elimina el espacio extra que los navegadores ponen bajo las imágenes */
+    display: block;
+}
+
+/* Contenedor interno */
+.fondo-creacion-adan {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* La imagen SVG */
+.img-creacionadan-full {
+    width: 100vw;      /* Ocupa el 100% del ancho de la ventana */
+    height: auto;      /* Mantiene la proporción original del arte */
+    display: block;
+    
+    /* Aseguramos que se escale correctamente si el archivo es pequeño */
+    min-width: 100%;
+    
+    /* Renderizado suave para vectores */
+    shape-rendering: geometricPrecision;
+}
+
+/* galeria */
+.seccion-galeria-proyectos {
+    width: 100%;
+    position: relative;
+    /* Esto hace que la sección suba y se encime sobre la de Adán */
+    margin-top: -250px; 
+    z-index: 10; /* Asegura que esté por encima */
+    display: block;
+    line-height: 0;
+    margin-bottom: -400px;
+}
+
+.contenedor-galeria-full {
+    width: 100%;
+    overflow: hidden;
+}
+
+.img-proyectos-overlay {
+    width: 100vw; /* Extremo a extremo */
+    height: auto;
+    display: block;
+    
+    /* Filtro sutil de sombra para dar profundidad sobre la sección anterior */
+    filter: drop-shadow(0px -10px 20px rgba(0,0,0,0.2));
+    
+    /* Animación de aparición */
+    animation: aparecerDesdeAbajo 1s ease-out forwards;
+}
+
+@keyframes aparecerDesdeAbajo {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

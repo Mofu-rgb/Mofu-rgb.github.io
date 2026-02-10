@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 534.36 884.83">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a72dad;
+      }
+
+      .cls-2 {
+        stroke-width: .95px;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-16, .cls-17, .cls-18, .cls-20, .cls-21 {
+        stroke: #4802c0;
+      }
+
+      .cls-2, .cls-11, .cls-21 {
+        fill: #2c0791;
+      }
+
+      .cls-3 {
+        stroke-width: 1.44px;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-7, .cls-8, .cls-18, .cls-22 {
+        fill: none;
+      }
+
+      .cls-23 {
+        font-family: Montserrat-Medium, Montserrat;
+        font-weight: 500;
+      }
+
+      .cls-23, .cls-24, .cls-25, .cls-26 {
+        fill: #d9e8fc;
+      }
+
+      .cls-23, .cls-26 {
+        font-size: 10.91px;
+      }
+
+      .cls-27, .cls-15, .cls-16, .cls-19 {
+        fill: #4802c0;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-29 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-5 {
+        stroke-width: 2.47px;
+      }
+
+      .cls-30 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-31 {
+        fill: #b2bfce;
+      }
+
+      .cls-32, .cls-9, .cls-13, .cls-17 {
+        fill: #ede8f9;
+      }
+
+      .cls-33 {
+        mask: url(#mask);
+      }
+
+      .cls-34 {
+        fill: #6a48b5;
+      }
+
+      .cls-35 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        fill: #23016d;
+        stroke: #23016d;
+        stroke-width: .89px;
+      }
+
+      .cls-7 {
+        stroke-width: 1.31px;
+      }
+
+      .cls-7, .cls-22 {
+        stroke: #d9e8fc;
+        stroke-linecap: round;
+      }
+
+      .cls-8 {
+        stroke-width: 1.39px;
+      }
+
+      .cls-36 {
+        letter-spacing: 0em;
+      }
+
+      .cls-10 {
+        stroke-width: 1.14px;
+      }
+
+      .cls-10, .cls-12, .cls-14, .cls-37 {
+        fill: #cdbdf9;
+      }
+
+      .cls-38 {
+        letter-spacing: .02em;
+      }
+
+      .cls-11, .cls-17 {
+        stroke-width: 1.15px;
+      }
+
+      .cls-12 {
+        stroke-width: 1.11px;
+      }
+
+      .cls-13 {
+        stroke-width: 1.72px;
+      }
+
+      .cls-14 {
+        stroke-width: 1.42px;
+      }
+
+      .cls-15 {
+        stroke-width: 1.72px;
+      }
+
+      .cls-15, .cls-19 {
+        isolation: isolate;
+        stroke: #104be3;
+      }
+
+      .cls-39 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-16 {
+        stroke-width: 1.83px;
+      }
+
+      .cls-40 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-41 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-42 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-25 {
+        font-family: Montserrat-ExtraBold, Montserrat;
+        font-size: 14.86px;
+      }
+
+      .cls-25, .cls-26 {
+        font-weight: 700;
+      }
+
+      .cls-18 {
+        stroke-width: 1.1px;
+      }
+
+      .cls-26 {
+        font-family: Montserrat-Bold, Montserrat;
+      }
+
+      .cls-43 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-44 {
+        letter-spacing: 0em;
+      }
+
+      .cls-45 {
+        letter-spacing: 0em;
+      }
+
+      .cls-46 {
+        fill: #2f048c;
+      }
+
+      .cls-19 {
+        stroke-width: 1.85px;
+      }
+
+      .cls-47 {
+        fill: #104be3;
+      }
+
+      .cls-20 {
+        fill: #2f3cb3;
+      }
+
+      .cls-48 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-21 {
+        stroke-width: 1.04px;
+      }
+
+      .cls-49 {
+        fill: #48347f;
+      }
+
+      .cls-22 {
+        stroke-width: 1.28px;
+      }
+
+      .cls-50 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-51 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-52 {
+        letter-spacing: 0em;
+      }
+
+      .cls-53 {
+        filter: url(#luminosity-noclip);
+      }
+    </style>
+    <filter id="luminosity-noclip" x="-2.82" y="812.71" width="540" height="75" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="mask" x="-2.82" y="812.71" width="540" height="75" maskUnits="userSpaceOnUse">
+      <g class="cls-53">
+        <image width="540" height="75" transform="translate(-2.82 812.71)" xlink:href="data:image/png;base64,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"/>
+      </g>
+    </mask>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <g class="cls-33">
+        <g>
+          <ellipse class="cls-37" cx="267.18" cy="850.17" rx="266.49" ry="33.97"/>
+          <ellipse class="cls-8" cx="267.18" cy="850.17" rx="266.49" ry="33.97"/>
+        </g>
+      </g>
+      <path class="cls-27" d="M171.59,430.26c-1.06,57.13-1.96,121.91-3.02,179.04,1.77,59.61,3.54,119.22,5.31,178.83-.05,2.71,1.88,5.05,4.56,5.51l24.49.66c3.41.58,6.56-1.95,6.73-5.41l16.93-147.53,9.74-143.96,22.47,145.28,21.72,150.19c.21,2.51,2.14,4.52,4.64,4.85l27.04,1c3.18.41,5.93-2.2,5.68-5.4l-6.32-180.69-16.66-180.6c-16.67,2.58-36.37,4.46-58.47,4.34-24.86-.14-46.75-2.78-64.85-6.13Z"/>
+      <path class="cls-20" d="M179.79,793.75l23.15.55c-.04,5.24.71,11.31,1.79,18.13,1.24,7.85,3.16,14.61,5.11,20.09-4.45-1.35-10.98-2.81-18.96-2.74-7.76.06-14.11,1.54-18.49,2.91,1.98-4.93,3.96-12.29,5.45-19.23,1.64-7.67,1.82-14,1.96-19.7Z"/>
+      <path class="cls-20" d="M172.38,832.69c4.37-1.38,10.73-2.85,18.49-2.91,7.97-.06,14.51,1.39,18.96,2.74.66.73,4.29,4.85,3.92,11.06-.38,6.4-4.72,10.12-5.45,10.72h-37.28c-.49-.41-5.75-4.99-5.11-12.26.6-6.76,5.81-8.93,6.47-9.36Z"/>
+      <path class="cls-1" d="M195.72,794.03c.05,5.41.42,11.56,1.36,18.26.98,7.01,2.12,12.85,3.64,18.26-2.86-.43-6.17-.74-9.85-.77-3.86-.03-7.33.26-10.3.68,3.33-7.53,5-13.94,5.91-18.55,1.48-7.49,2.49-18,2.49-18l6.74.13Z"/>
+      <path class="cls-20" d="M289.06,798.17l23.15.55c-.04,5.24.71,11.31,1.79,18.13,1.24,7.85,3.16,14.61,5.11,20.09-4.45-1.35-10.98-2.81-18.96-2.74-7.76.06-14.11,1.54-18.49,2.91,1.98-4.93,3.96-12.29,5.45-19.23,1.64-7.67,1.82-14,1.96-19.7Z"/>
+      <path class="cls-20" d="M281.66,837.11c4.37-1.38,10.73-2.85,18.49-2.91,7.97-.06,14.51,1.39,18.96,2.74.66.73,4.29,4.85,3.92,11.06-.38,6.4-4.72,10.12-5.45,10.72h-37.28c-.49-.41-5.75-4.99-5.11-12.26.6-6.76,5.81-8.93,6.47-9.36Z"/>
+      <path class="cls-1" d="M305,798.45c.05,5.41.42,11.56,1.36,18.26.98,7.01,2.12,12.85,3.64,18.26-2.86-.43-6.17-.74-9.85-.77-3.86-.03-7.33.26-10.3.68,3.33-7.53,5-13.94,5.91-18.55,1.48-7.49,2.49-18,2.49-18l6.74.13Z"/>
+      <path class="cls-4" d="M205.83,179.25c-.04-.85.01-2.35.89-3.77.21-.35,1.07-1.64,4.34-3,1.53-.64,3.91-1.42,7.02-1.66"/>
+      <path class="cls-27" d="M222.49,193.88c2.18.32,4.18.61,7.12.56,2.67-.04,4.62-.06,6.63-.39l.16,3.59c-2.02.34-4.39.6-7.06.64-2.94.05-4.77-.07-6.94-.39l.09-4Z"/>
+      <ellipse class="cls-49" cx="228.56" cy="178.65" rx="23.02" ry="8.68"/>
+      <path class="cls-14" d="M217.42,167.42c.45,3.86.77,8.32.77,13.27,0,5.69-.44,10.76-1.02,15.03,7.49-.21,14.38-.21,21.87-.41-.67-4.14-.63-9.19-.85-14.62-.21-5.3-.06-10.08.26-14.2-2.88.96-6.71,1.86-11.23,1.97-3.83.09-7.16-.41-9.79-1.04Z"/>
+      <path class="cls-4" d="M237.55,171.08c1.49-.07,5.01-.03,8.74,2.04,3.45,1.91,5.3,4.55,6.08,5.83"/>
+      <path class="cls-12" d="M231.25,174.57c-15.32-.06-26.73-7.76-28.56-9.03-7.71-5.35-12.34-11.73-14.79-15.72l-1.39-81.65h90.17l-1.08,81.53c-1.79,2.55-18.08,24.96-44.35,24.86Z"/>
+      <path class="cls-13" d="M271.14,121.56c.33,8.26-7.45,15.75-15.75,15.75-9.31,0-16.79-9.12-15.75-15.75.62-3.93,4.15-6.48,7.2-8.67,3.32-2.39,8.12-5.84,13.8-4.49,5.77,1.37,10.26,7.17,10.5,13.16Z"/>
+      <circle class="cls-6" cx="254.41" cy="122.61" r="5.93"/>
+      <circle class="cls-32" cx="254.13" cy="122.84" r="2.47"/>
+      <path class="cls-17" d="M191.95,120.91c-.33,8.26,7.45,15.75,15.75,15.75,9.41,0,16.92-9.4,15.75-15.75-.59-3.18-3.27-5.18-6.83-7.82-4.23-3.14-8.78-6.52-14.17-5.34-5.72,1.24-10.26,7.14-10.5,13.16Z"/>
+      <circle class="cls-6" cx="208.01" cy="121.8" r="5.93"/>
+      <circle class="cls-32" cx="208.45" cy="121.86" r="2.47"/>
+      <g>
+        <path class="cls-10" d="M187.81,130.48l.36-11.65c.05-1.47-.68-2.86-1.92-3.66h0c-1.92-1.24-4.47-.78-5.84,1.05l-.82,1.1c-.64.86-.99,1.91-1,2.99l-.12,15.49c0,.71.22,1.41.65,1.98l2.99,3.98c.82,1.09,2.44,1.13,3.31.07l2.57-3.14c.26-.31.38-.71.35-1.11l-.54-7.11Z"/>
+        <path class="cls-10" d="M186.48,121.69l-1.65-2.97c-.59-.58-1.54-.56-2.11.03l-1.7,1.75c-.43.44-.67,1.02-.69,1.63-.07,2.87-.25,11.29-.17,11.61.1.39,1.65,3.8,1.65,3.8"/>
+      </g>
+      <g>
+        <path class="cls-10" d="M275.22,128.67l-.36-11.65c-.05-1.47.68-2.86,1.92-3.66h0c1.92-1.24,4.47-.78,5.84,1.05l.82,1.1c.64.86.99,1.91,1,2.99l.12,15.49c0,.71-.22,1.41-.65,1.98l-2.99,3.98c-.82,1.09-2.44,1.13-3.31.07l-2.57-3.14c-.26-.31-.38-.71-.35-1.11l.54-7.11Z"/>
+        <path class="cls-10" d="M276.55,119.88l1.65-2.97c.59-.58,1.54-.56,2.11.03l1.7,1.75c.43.44.67,1.02.69,1.63.07,2.87.25,11.29.17,11.61-.1.39-1.65,3.8-1.65,3.8"/>
+      </g>
+      <path class="cls-2" d="M190.25,92.92c-.97,6.07-1.83,12.97-2.38,20.61-.66,9.19-.74,17.53-.53,24.74-.62-.46-1.23-.92-1.85-1.37l-.93-20.42-1.26-1.3c.37-12.33.75-24.66,1.12-36.99,1.94,4.91,3.88,9.82,5.81,14.72Z"/>
+      <path class="cls-11" d="M269.3,90.06c1.44,6.07,2.72,12.97,3.53,20.61.98,9.19,1.1,17.53.79,24.74.92-.46,1.83-.92,2.75-1.37l1.37-20.42,1.87-1.3c-.56-12.33-1.11-24.66-1.67-36.99-2.88,4.91-5.76,9.82-8.64,14.72Z"/>
+      <path class="cls-16" d="M180.76,77.78c-2.88-.59-7.46-1.16-12.94-.22-6.91,1.19-11.85,4.19-14.43,6.04,1.37-4.74,4.66-13.78,12.66-22.38,8.5-9.13,17.94-13.05,22.65-14.66-.99-3.76-2.9-8.99-6.76-14.27-8.15-11.17-19.51-15.07-23.82-16.3,6.03-.56,21.09-1.11,36.69,7.65,10.1,5.67,16.39,12.97,19.78,17.63,1.52-6.88.86-11.99.07-15.25-3.33-13.71-16.25-24.65-16.04-25.01.02,0,.05,0,.06,0,21.88,12.33,26.86,18.33,26.86,18.33,3.08,3.71,7.21,9.5,10.58,17.55,3.5-3.24,8.16-6.95,14.11-10.3,9.88-5.56,19.16-7.78,25.52-8.74-3.74,2.12-8.75,5.58-13.35,11.08-2.15,2.56-3.79,5.08-5.06,7.33,7.34-3.23,13.6-4.71,17.93-5.46,16.37-2.83,34.04-.26,33.87.77,0,0,0,0,0,.01-.45,1.22-12.28,2.75-19.94,6.01-7.44,3.16-14.03,9.26-14.07,9.28,2.03-.72,12.83-4.33,24.48,1.25,10.76,5.16,14.87,14.62,15.77,16.85-4.33-2.42-11.05-5.48-19.75-6.79-5.42-.82-10.19-.74-13.95-.39,2.88,2.26,7.54,6.58,10.76,13.47,5.65,12.1,2.79,23.5,1.83,26.79-11.64-14.86-15.25-17.25-16.36-16.58-4.47,4.16-8.93,8.31-13.4,12.47.39-2.42.77-7.14-1.53-12.08-1.01-2.18-3.3-6.01-4.85-5.63-1.76.44-.48,5.85-3.57,11.92-1.45,2.85-3.34,4.82-4.73,6.05-.04-2.86-.66-5.03-1.18-6.42-1.55-4.13-3.74-5.35-3.76-5.35-.03,0-.05.01-.05.01,0,0,0,0,0,0,0,0-.05.01-.1.05-.03.03-4.83,2.91-12.23,7.36.38-.73,2.57-5.11.75-10.28-1.68-4.79-5.6-6.86-6.43-7.27-4.49,1.75-7.6,5.61-7.98,9.97-.33,3.87,1.6,6.76,2.27,7.67-7.74-1.94-11.67-4.71-13.84-7.01-.64-.68-2.11-2.36-3.36-2-1.55.45-1.85,3.76-1.94,4.81-.14,1.57-.12,4.39,1.52,7.85-1.68-.91-4.43-2.69-6.88-5.82-2.67-3.42-3.72-6.83-4.15-8.74-.79.77-2.23,2.38-3.01,4.86-1.07,3.43-.21,6.35.15,7.36-1.95-1.59-4.67-4.26-6.77-8.25-1-1.9-1.65-3.69-2.08-5.22Z"/>
+      <path class="cls-21" d="M235.09,111.6c1.63-1.7,3.56-4.01,5.45-7.08,1.45-2.35,2.56-4.62,3.41-6.62.36.67.84,1.76,1.14,3.23.38,1.93.24,3.57.11,4.47,1.84-.93,4.04-2.29,6.36-4.31,3.31-2.89,5.68-6.09,7.27-8.62.04,1.95.08,3.9.11,5.85.94.02,3.88-.1,6.7-2.93,2.72-2.72,3.69-6.31,3.97-7.55.75,2.09,2.5,7.68,1.25,14.17-.37,1.91-.92,3.51-1.48,4.77-4.2-.65-9.23-.99-14.88-.46-7.81.73-14.39,2.88-19.42,5.08Z"/>
+      <path class="cls-21" d="M225.55,110.9c-1.63-1.7-3.56-4.01-5.45-7.08-1.45-2.35-2.56-4.62-3.41-6.62-.36.67-.84,1.76-1.14,3.23-.38,1.93-.24,3.57-.11,4.47-1.84-.93-4.04-2.29-6.36-4.31-3.31-2.89-5.68-6.09-7.27-8.62-.04,1.95-.08,3.9-.11,5.85-.94.02-3.88-.1-6.7-2.93-2.72-2.72-3.69-6.31-3.97-7.55-.75,2.09-2.5,7.68-1.25,14.17.37,1.91.92,3.51,1.48,4.77,4.2-.65,9.23-.99,14.88-.46,7.81.73,14.39,2.88,19.42,5.08Z"/>
+      <path class="cls-3" d="M231.27,126.09c.17,1.33.32,4.02-.88,7.07-.95,2.4-2.34,4.02-3.24,4.91l5.89,6.68"/>
+      <path class="cls-46" d="M207.13,191.92c4.49,1.62,11.65,3.59,20.6,3.53,9.49-.06,16.98-2.37,21.53-4.17,4.61,82.95,9.22,165.9,13.83,248.85l-50.04.34-5.92-248.55Z"/>
+      <path class="cls-34" d="M205.32,179.31l-1.28,12.28c-.1,1.4-1.06,2.59-2.41,2.99l-33.29,9.67c-1.16.34-1.96,1.4-1.97,2.6l-1.63,228.96c0,1.3,1.01,2.37,2.3,2.44l54.6,2.79c5.2.27,9.51-3.98,9.32-9.19l-6.78-186.02-1.96-60.64c-2.23,1.1-3.97,1.1-4.95.98-.52-.06-1.29-.29-2.82-.77-2.33-.72-3.63-1.3-4.24-1.6-.87-.41-1.36-.65-1.99-1.12-.68-.5-1.55-1.14-2.06-2.22-.17-.37-.54-1.29-.54-1.29h0"/>
+      <path class="cls-34" d="M166.96,205.59c.47,12.67.93,25.34,1.4,38.02.47,12.67.93,25.34,1.4,38.02-4.12,6.8-26.87,38.69-31.01,45.49-9.05,14.88-18.13,29.74-27.24,44.58-.9.36-11.52,4.38-20.69-2.03-5.81-4.06-7.7-9.96-8.22-11.88,9.62-22.65,21.12-46.94,34.91-72.31,16.33-30.04,33.19-56.65,49.45-79.88Z"/>
+      <path class="cls-34" d="M301.89,203.29c-2.82,13-8.38,66.62-11.2,79.63,3.42,7.18,23.66,36.93,27.09,44.11,7.52,15.71,15.06,31.41,22.64,47.08.99.48,9.34,4.31,18.1-.09,7.84-3.94,10.13-11.51,10.48-12.76-7.3-23.5-14.73-46.93-25.91-73.55-13.24-31.53-27.35-59.69-41.2-84.43Z"/>
+      <path class="cls-18" d="M368.37,361.55l-18.26-44.19s6.08,13.69-1.52,17.39c-7.6,3.69-13.16-3.12-13.37-5.67l2.66,42.47c.84.47,10.85,5.85,20.78.7,6.29-3.26,8.94-8.87,9.71-10.7Z"/>
+      <path class="cls-18" d="M82.07,356.74l25.6-40.39s-8.35,12.44-1.5,17.39c6.85,4.95,13.5-.8,14.14-3.28l-9.93,41.38c-.91.32-11.69,3.89-20.59-2.89-5.64-4.3-7.27-10.28-7.72-12.22Z"/>
+      <path class="cls-27" d="M118.55,292.48c-.45.71-1.13,1.72-1.5,2.26-.21.51.3.77.5,1.19.3.54.09,1.22-.07,1.75-.14.52-.49,1.76-.63,2.25-.1.39-.08.12,0,.5.32,1.34.71,2.55.94,3.92,0,.11-.04.28-.06.35-.3.96-.74,2.29-1.05,3.24,0,0-.04.13,0,0,.01-.07,0-.15-.04-.21-.03-.05-.03-.04-.01-.02l.03.04c.28.42,1,1.55,1.27,1.96,0,0,.21.33.21.33.23.27.11.79-.13.94-.84.78-2.06,1.91-2.91,2.67.07-.05.09-.22,0-.3-.05-.05,0,0,0,0,.84.9,1.7,1.8,2.51,2.73-.99-.75-1.94-1.54-2.9-2.32-.19-.14-.18-.43,0-.57.75-.83,1.87-2.05,2.64-2.87.09-.09-.03.02-.03.08-.02.06.02.16.03.17-.14-.19-.53-.75-.68-.95,0,0-.9-1.27-.9-1.27-.1-.12-.19-.37-.16-.55.06-.25.13-.42.19-.65.15-.47.55-1.74.7-2.23,0,0,.19-.59.19-.59l-.14-.63c-.25-1.08-.48-2.16-.7-3.24-.05-.16-.04-.48.03-.64.2-.59.64-1.79.85-2.39,0,0,.25-.7.25-.7.17-.48-.21-.82-.41-1.23-.12-.33-.08-.7.09-.99.62-.68,1.23-1.38,1.88-2.04h0Z"/>
+      <path class="cls-34" d="M236.04,185.42s11.23,1.02,16.47-7.02l.32,11.36c.04,1.35,1,2.49,2.31,2.76l45.25,9.39c.89.18,1.52.96,1.53,1.87l1.18,237.43-54.45-.08c-3.68,0-6.68-2.94-6.77-6.62l-5.84-249.09Z"/>
+      <g>
+        <path class="cls-27" d="M335.33,210l-13.47-.63,1.23,19.54-191.64,1.81c-2.11.02-3.81,1.67-3.81,3.71v144.39c0,6.54,5.5,11.84,12.29,11.84h183.95c6.81,0,12.32-5.34,12.29-11.9l-.83-168.77Z"/>
+        <polygon class="cls-19" points="127.03 230.18 325.81 230.01 340.9 216.85 341.28 207.78 126.99 205.81 127.03 230.18"/>
+        <g>
+          <ellipse class="cls-24" cx="328.09" cy="217.57" rx="5.3" ry="4.72"/>
+          <path class="cls-31" d="M326.82,213.03c-.27.03-.63.09-1.02.24-.26.1-.48.22-.65.33,1.26,2.86,2.52,5.72,3.78,8.59.23.02.61,0,1.04-.13.31-.1.55-.25.71-.36-1.29-2.89-2.57-5.77-3.86-8.66Z"/>
+        </g>
+        <polygon class="cls-24" points="308.13 208.61 278.42 208.61 285.24 229.37 314.22 229.41 308.13 208.61"/>
+        <polygon class="cls-24" points="239.88 207.74 210.76 207.67 217.05 229.45 246.02 229.48 239.88 207.74"/>
+        <polygon class="cls-24" points="178.29 207.15 148.35 206.02 155.85 229.51 184.83 229.54 178.29 207.15"/>
+        <path class="cls-15" d="M129.62,230.86l195.26-.17,11.37,11.73.38,8.02-209.73,1.97v-18.84c.01-1.49,1.22-2.7,2.72-2.71Z"/>
+        <polygon class="cls-24" points="304.18 249.74 275.11 249.78 281.76 231.41 310.12 231.35 304.18 249.74"/>
+        <polygon class="cls-24" points="237.39 250.59 208.89 250.68 215.01 231.42 243.37 231.36 237.39 250.59"/>
+        <polygon class="cls-24" points="177.11 251.17 147.81 252.21 155.12 231.43 183.48 231.37 177.11 251.17"/>
+        <text class="cls-25" transform="translate(134.81 275.23)"><tspan x="0" y="0">CHEF </tspan><tspan class="cls-28" x="46.67" y="0">S</tspan><tspan class="cls-51" x="56.14" y="0">T</tspan><tspan x="65.36" y="0">UDIO</tspan></text>
+        <text class="cls-26" transform="translate(135.68 293.4)"><tspan class="cls-48" x="0" y="0">P</tspan><tspan class="cls-52" x="7.88" y="0">RODU</tspan><tspan class="cls-29" x="42.73" y="0">C</tspan><tspan x="50.49" y="0">TION</tspan></text>
+        <text class="cls-23" transform="translate(219.7 293.4)"><tspan class="cls-41" x="0" y="0">P</tspan><tspan x="7.75" y="0">o</tspan><tspan class="cls-38" x="14.68" y="0">r</tspan><tspan class="cls-40" x="19.32" y="0">t</tspan><tspan class="cls-52" x="23.62" y="0">a</tspan><tspan class="cls-45" x="30.15" y="0">f</tspan><tspan class="cls-36" x="33.91" y="0">olio </tspan><tspan class="cls-30" x="56.8" y="0">V</tspan><tspan class="cls-29" x="64.17" y="0">.</tspan><tspan x="66.5" y="0">1</tspan></text>
+        <text class="cls-23" transform="translate(203.07 312.07)"><tspan x="0" y="0">Saul Siñani</tspan></text>
+        <text class="cls-23" transform="translate(137.48 380.52)"><tspan x="0" y="0">16 / 01 / </tspan><tspan class="cls-44" x="41.52" y="0">2</tspan><tspan x="47.77" y="0">6</tspan></text>
+        <text class="cls-23" transform="translate(227.07 380.29)"><tspan x="0" y="0">01</tspan></text>
+        <text class="cls-23" transform="translate(292.06 380.29)"><tspan x="0" y="0">01</tspan></text>
+        <line class="cls-22" x1="220.83" y1="298.41" x2="325.93" y2="298.41"/>
+        <text class="cls-26" transform="translate(136.33 314.49)"><tspan x="0" y="0">DIRE</tspan><tspan class="cls-50" x="27.94" y="0">C</tspan><tspan class="cls-35" x="35.7" y="0">T</tspan><tspan x="42.34" y="0">OR</tspan></text>
+        <text class="cls-26" transform="translate(136.85 332.69)"><tspan class="cls-43" x="0" y="0">C</tspan><tspan x="7.75" y="0">AMERA</tspan></text>
+        <text class="cls-26" transform="translate(146.95 354.36)"><tspan class="cls-48" x="0" y="0">D</tspan><tspan class="cls-39" x="8.91" y="0">A</tspan><tspan x="16.88" y="0">TE</tspan></text>
+        <text class="cls-26" transform="translate(213.33 354.82)"><tspan x="0" y="0">SCENE</tspan></text>
+        <text class="cls-26" transform="translate(283.35 354.82)"><tspan class="cls-39" x="0" y="0">T</tspan><tspan x="6.36" y="0">AKE</tspan></text>
+        <line class="cls-22" x1="203.2" y1="315" x2="326.27" y2="315"/>
+        <line class="cls-22" x1="192.13" y1="332.98" x2="326.62" y2="332.64"/>
+        <line class="cls-22" x1="137.74" y1="361.79" x2="328.35" y2="361.44"/>
+        <line class="cls-7" x1="195.94" y1="385.88" x2="195.71" y2="345.31"/>
+        <line class="cls-7" x1="269" y1="386.8" x2="268.77" y2="346.23"/>
+        <text class="cls-23" transform="translate(191.47 329.35)"><tspan x="0" y="0">R</tspan><tspan class="cls-42" x="7.93" y="0">e</tspan><tspan class="cls-52" x="14.45" y="0">aleme 8 5G</tspan></text>
+      </g>
+      <path class="cls-14" d="M105.04,320.49l18.57-26.84c.6-.87,1.58-1.42,2.64-1.49l17.52-1.08c1.65.04,2.03.67,2.03,2.32v2.48c0,1.51-1.23,2.72-2.74,2.71l-15.94-.16,23.23-.14c1.05,0,1.91.82,1.96,1.87l.11,2.69c.05,1.17-.85,2.17-2.02,2.24l-24.04,1.39,21.55-.96c.87-.04,1.56.7,1.47,1.57l-.22,2c-.07.63-.56,1.12-1.19,1.18l-20.26,2.06,16.3-1.53c1-.09,1.83.77,1.7,1.77l-.34,2.62c-.15,1.11-1.03,1.98-2.15,2.1l-16.87,1.82c-2.05.22-3.74,1.73-4.18,3.75l-1.96,8.96c-.61.66-2.99,3.04-6.9,3.49-3.65.42-6.34-1.09-7.15-1.58-.72-.83-1.79-2.3-2.37-4.39-1.06-3.86.33-7.07.76-7.97l.48-.88Z"/>
+      <path class="cls-14" d="M351.99,321.9l-13.67-29.64c-.44-.96-1.31-1.67-2.34-1.92l-17.07-4.09c-1.63-.24-2.11.31-2.4,1.94l-.43,2.45c-.26,1.48.74,2.9,2.23,3.14l15.73,2.59-22.86-4.14c-1.03-.19-2.03.48-2.25,1.5l-.58,2.63c-.25,1.15.46,2.28,1.61,2.55l23.44,5.51-21.06-4.66c-.85-.19-1.66.42-1.72,1.29l-.13,2c-.04.63.36,1.2.97,1.37l19.61,5.52-15.8-4.32c-.97-.27-1.94.44-1.98,1.45l-.11,2.64c-.05,1.12.68,2.13,1.75,2.44l16.3,4.7c1.98.57,3.38,2.35,3.47,4.41l.39,9.17c.49.75,2.42,3.51,6.2,4.63,3.52,1.04,6.44.02,7.31-.33.85-.69,2.16-1.95,3.09-3.92,1.71-3.62.89-7.03.63-7.99l-.32-.95Z"/>
+      <g>
+        <path class="cls-27" d="M186.81,438.36c-.69,3.05-1.93,7.04-4.25,11.33-3.19,5.91-7.11,9.94-9.91,12.39"/>
+        <path class="cls-47" d="M186.81,438.36c-.68,9.46-6.16,18.62-14.16,23.71,6.07-7.11,10.8-14.98,14.16-23.71h0Z"/>
+      </g>
+      <g>
+        <path class="cls-27" d="M283.43,440.7c1.28,3.55,3.26,8.01,6.37,12.74,2.88,4.38,5.92,7.77,8.49,10.26"/>
+        <path class="cls-47" d="M283.43,440.7c1.99,3.52,4.74,8.51,6.94,11.82,2.1,3.35,5.55,7.95,7.92,11.19-7.57-5.39-13.05-13.89-14.86-23h0Z"/>
+      </g>
+      <g>
+        <line class="cls-27" x1="234.38" y1="445.06" x2="233" y2="471.96"/>
+        <path class="cls-47" d="M234.38,445.06c.32,9-.39,17.97-1.38,26.9-.07-8.99.14-17.98,1.38-26.9h0Z"/>
+      </g>
+      <g>
+        <line class="cls-27" x1="238.73" y1="446.59" x2="237.95" y2="471.06"/>
+        <path class="cls-47" d="M238.87,446.59c.2,8.16-.08,16.34-.92,24.47-.27-6.12-.13-12.25.18-18.37.11-2.04.24-4.08.45-6.11h.29Z"/>
+      </g>
+      <g>
+        <path class="cls-9" d="M203.96,143.78c3.35-2.18,9.12,9.45,18.77,10.04,10.05.62,15.32-6.3,25.83-10.55,1.79-.72,6.08.5,8.68,3.74,2.63,3.29,2.07,7.52,1.87,8.68-2.35,2.52-7.62,7.49-16,10.04-2.94.9-11.69,3.14-21.74-.26-6.29-2.13-10.03-5.43-13.62-8.6-2.74-2.42-4.29-4.35-4.81-6.98-.06-.29-.91-4.87,1.02-6.13Z"/>
+        <path class="cls-27" d="M257.96,148.62l-11.4,6.81-.24.15c-.06-.03-2.33-1.26-2.46-1.33,0,0,.72-.32.72-.32l-1.85,5.15.88-5.4.11-.65.62.33,2.21,1.19h-.49s11.4-6.8,11.4-6.8l.51.86h0Z"/>
+        <path class="cls-27" d="M202.9,147.66c6.38,5.8,16.88,14.34,26.04,11.89-7.45,2.21-14.85-2.48-20.83-6.48-2.05-1.46-4.02-3-5.9-4.69,0,0,.69-.72.69-.72h0Z"/>
+      </g>
+      <g>
+        <rect class="cls-5" x="187.05" y="106.5" width="40.84" height="30.63" rx="5.01" ry="5.01"/>
+        <rect class="cls-5" x="234.47" y="107.09" width="40.84" height="30.63" rx="5.01" ry="5.01"/>
+        <line class="cls-5" x1="227.63" y1="121.67" x2="234.44" y2="121.67"/>
+      </g>
+    </g>
+  </g>
+</svg>

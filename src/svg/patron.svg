@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1924.75 1373.77">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke-width: 2px;
+      }
+
+      .cls-2, .cls-3, .cls-9, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        stroke: #6e6ece;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        stroke-width: 1.49px;
+      }
+
+      .cls-9 {
+        fill: url(#saulito);
+      }
+
+      .cls-9, .cls-5 {
+        stroke-width: 3.32px;
+      }
+
+      .cls-4 {
+        stroke-width: 2.32px;
+      }
+
+      .cls-6 {
+        stroke-width: 1.47px;
+      }
+
+      .cls-7 {
+        stroke-width: 2.57px;
+      }
+
+      .cls-8 {
+        stroke-width: 1.56px;
+      }
+    </style>
+    <pattern id="saulito" x="0" y="0" width="327.41" height="341.36" patternTransform="translate(-5971.02 -2451.96)" patternUnits="userSpaceOnUse" viewBox="0 0 327.41 341.36">
+      <g>
+        <rect class="cls-1" y="0" width="327.41" height="341.36"/>
+        <polygon class="cls-4" points="18.87 1.53 51.3 96.64 117.46 21 18.87 1.53"/>
+        <polygon class="cls-3" points="231.8 194.73 178.58 158.44 173.76 222.67 231.8 194.73"/>
+        <circle class="cls-5" cx="69.32" cy="204.87" r="67.66"/>
+        <circle class="cls-6" cx="234.83" cy="31.45" r="29.92"/>
+        <circle class="cls-2" cx="264.75" cy="130.01" r="40.77"/>
+        <polygon class="cls-8" points="195.72 132.46 139.23 106.44 165.25 49.94 221.74 75.96 195.72 132.46"/>
+        <polygon class="cls-7" points="253.04 339.54 180.48 266.99 253.04 194.43 325.6 266.99 253.04 339.54"/>
+      </g>
+    </pattern>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-9" x="1.66" y="1.66" width="1921.43" height="1370.45"/>
+  </g>
+</svg>

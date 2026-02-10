@@ -1,0 +1,198 @@
+:root {
+    --color-principal: #8383db;
+    --color-circulo: #6e6ece;
+    --color-oscuro: #5a5ab5;
+}
+
+/* 1. AJUSTE FUNDAMENTAL PARA EL FOOTER PEGAJOSO */
+html, body {
+    height: 100%; /* Necesario para que el body sepa cuánto medir */
+    margin: 0;
+    padding: 0;
+}
+
+.about-page {
+    display: flex;
+    flex-direction: column; /* Alinea contenido en columna */
+    min-height: 100vh;      /* Ocupa al menos el 100% de la pantalla */
+    background-color: #D9E8FC;
+    overflow-x: hidden;
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.about-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../src/svg/patron.svg');
+    background-size: 100% auto; 
+    background-repeat: repeat; 
+    background-position: center;
+    opacity: 0.12; 
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* 2. EL CONTENEDOR CRECE PARA EMPUJAR AL FOOTER */
+.about-container {
+    flex: 1; /* Esto hace que el main crezca y empuje el footer al fondo */
+    padding: 0;
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Header */
+.about-header {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 5%; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.about-header .line {
+    flex: 1;
+    height: 6px;
+    background-color: #4802c0;
+    border-radius: 10px;
+    min-width: 50px;
+}
+
+.about-header h1 {
+    font-size: 3.5rem; 
+    font-weight: 800;
+    color: #4802c0; 
+    margin: 0;
+    white-space: nowrap; 
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 0;
+    margin-left: 1%;
+}
+
+.tab-link {
+    text-decoration: none;
+    color: inherit;
+    display: contents;
+}
+
+.tab-item {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.tab-item:hover { transform: translateY(-5px) scale(1.05); }
+
+.tab-item.active { 
+    background-color: var(--color-oscuro); 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+    transform: scale(1.05);
+}
+
+.tab-item .icon img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+/* Tarjeta */
+.tarjeta-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 0;
+    height: 480px; /* Ajustado para que quepa el círculo grande */
+}
+
+.tarjeta {
+    background-color: var(--color-principal);
+    margin-left: 5%;
+    width: 80%;
+    height: 320px;
+    border-radius: 40px 240px 240px 40px; /* Simplificado */
+    padding: 40px 60px;
+    color: white;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+}
+
+.left-content { max-width: 60%; }
+.left-content h2 { font-size: 3.5rem; margin-bottom: 15px; }
+.left-content p { font-size: 1.1rem; line-height: 1.5; opacity: 0.9; }
+
+.left-content h2 {margin-top: 15px;}
+/* Círculo */
+.circle-container {
+    position: absolute;
+    right: 5%;
+    z-index: 2;
+}
+
+.circle {
+    background-color: var(--color-circulo);
+    width: 480px;
+    height: 480px;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.circle img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Valores */
+.valores-list { list-style: none; padding: 0; margin-top: 10px; }
+.valores-list li {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    padding-left: 25px;
+    position: relative;
+}
+.valores-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: white;
+}
+
+
+/* Fuentes */
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../font/Montserrat-me.ttf') format('truetype');
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../font/Montserrat-Bold.ttf') format('truetype');
+    font-weight: bold;
+}
